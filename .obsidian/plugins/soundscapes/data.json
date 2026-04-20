@@ -1,0 +1,23 @@
+{
+  "soundscape": "sims",
+  "volume": 16,
+  "autoplay": false,
+  "scrollSongTitle": true,
+  "customSoundscapes": [
+    {
+      "id": "629bfec5-7a2f-453b-a457-873916b2cd1f",
+      "name": "teste",
+      "tracks": [
+        {
+          "name": "renoncae",
+          "id": "RDbwksjqmfAcU&index=2"
+        }
+      ]
+    }
+  ],
+  "myMusicIndex": [],
+  "myMusicFolderPath": "",
+  "reindexFrequency": "5",
+  "myMusicShuffle": false,
+  "currentTrackIndex": 0
+}

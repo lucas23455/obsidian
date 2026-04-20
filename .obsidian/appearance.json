@@ -1,0 +1,11 @@
+{
+  "interfaceFontFamily": "Comic Sans MS",
+  "accentColor": "#07463e",
+  "baseFontSizeAction": true,
+  "baseFontSize": 24,
+  "textFontFamily": "Comic Sans MS",
+  "cssTheme": "",
+  "enabledCssSnippets": [
+    "obsidian"
+  ]
+}
